@@ -2,7 +2,7 @@
 
 **The number dropped. Why?** WhyDip checks four explanations before anyone changes the product: noise, broken tracking, different visitors, or a real problem. If it is real, it names the group.
 
-[![CI](https://github.com/ArunVijayNura/whydip/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/whydip/actions/workflows/ci.yml)
+**[▶ Try it live](https://whydip.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/whydip/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/whydip/actions/workflows/ci.yml)
 
 ![A break that the total does not show](docs/img/demo.png)
 
